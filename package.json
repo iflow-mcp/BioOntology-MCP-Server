@@ -1,5 +1,5 @@
 {
-  "name": "bioontology-server",
+  "name": "@iflow-mcp/bioontology-server",
   "version": "0.1.0",
   "description": "MCP server for BioOntology API access - search ontologies, annotate text, and explore biological concepts",
   "main": "build/index.js",
